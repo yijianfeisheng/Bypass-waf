@@ -1,0 +1,93 @@
+{
+  "evasion_methods": {
+    "URL Encode": {
+      "enabled": true,
+      "description": "URL编码绕过",
+      "type": "encode"
+    },
+    "Base64 Encode": {
+      "enabled": true,
+      "description": "Base64编码绕过",
+      "type": "encode"
+    },
+    "Unicode Encode": {
+      "enabled": true,
+      "description": "Unicode编码绕过",
+      "type": "encode"
+    },
+    "Keyword Split": {
+      "enabled": true,
+      "description": "关键词分割绕过",
+      "type": "replace",
+      "replacements": {
+        "select": "sel/*RANDOM*/ect",
+        "union": "uni/*RANDOM*/on",
+        "and": "an/*RANDOM*/d",
+        "or": "o/*RANDOM*/r"
+      }
+    },
+    "Angle Brackets Bypass": {
+      "enabled": true,
+      "description": "尖括号包裹绕过",
+      "type": "wrap",
+      "prefix": "<",
+      "suffix": ">"
+    },
+    "Single Quote Bypass": {
+      "enabled": true,
+      "description": "单引号绕过",
+      "type": "replace",
+      "replacements": {
+        "'": "SUBSTR('1', 1, 1)"
+      }
+    },
+    "Double Quote Bypass": {
+      "enabled": true,
+      "description": "双引号绕过",
+      "type": "replace",
+      "replacements": {
+        "\"": "\"\""
+      }
+    },
+    "AND/UNION Bypass": {
+      "enabled": true,
+      "description": "AND/UNION关键词绕过",
+      "type": "replace",
+      "replacements": {
+        "and": "&&",
+        "union": "UNI/*RANDOM*/ON"
+      }
+    },
+    "Comma Bypass": {
+      "enabled": true,
+      "description": "逗号绕过",
+      "type": "replace",
+      "replacements": {
+        ",": "||"
+      }
+    },
+    "Space Bypass": {
+      "enabled": true,
+      "description": "空格绕过",
+      "type": "replace",
+      "replacements": {
+        " ": "/**/"
+      }
+    },
+    "Dirty Data Bypass": {
+      "enabled": true,
+      "description": "脏数据干扰绕过",
+      "type": "custom"
+    }
+  },
+  "random_string": {
+    "min_length": 100,
+    "max_length": 1000,
+    "characters": "abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789"
+  },
+  "ui_settings": {
+    "window_title": "Payload 绕过工具 - 配置版",
+    "window_size": "700x550",
+    "columns_per_row": 3
+  }
+}
